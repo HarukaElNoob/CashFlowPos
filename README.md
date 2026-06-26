@@ -473,3 +473,5 @@ pnpm start
 5. **Configurar servidor de descargas** para los instaladores
 6. **Agregar mas idiomas** (Portugues, Frances, etc.)
 7. **Implementar recuperacion de contrasena**
+#   C a s h F l o w P o s  
+ 
